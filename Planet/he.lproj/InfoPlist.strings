@@ -1,0 +1,5 @@
+/* Camera */
+"NSCameraUsageDescription" = "Planet משתמש במצלמה כדי לצלם את צמחי הבית שלכם, לזהות אותם ולתת דף טיפול.";
+
+/* Photo library */
+"NSPhotoLibraryUsageDescription" = "Planet משתמש בתמונות שתבחרו כדי לזהות את צמחי הבית ולתת דף טיפול.";

@@ -1,0 +1,13 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.swiftpm/
+.idea/
+Config/Secrets.xcconfig
+.env
+.build/
+supabase/.temp
+supabase/.branches
+
